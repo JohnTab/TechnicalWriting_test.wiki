@@ -9,7 +9,6 @@ Placeholder text.
 | References | placeholder |
 
 ## Heading 2
-https://github.com/JohnTab/TechnicalWriting_test/blob/main/joshua-fuller-RSPVXlTfg1Y-unsplash.jpg
-
+![](https://github.com/JohnTab/TechnicalWriting_test/blob/main/joshua-fuller-RSPVXlTfg1Y-unsplash.jpg)
 ## Contact Information
 tabaranza@gmail.com
