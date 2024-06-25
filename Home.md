@@ -9,6 +9,7 @@ Placeholder text.
 | References | placeholder |
 
 ## Heading 2
-tabaranza@gmail.com
 
-## Heading 3
+
+## Contact Information
+tabaranza@gmail.com
