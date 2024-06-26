@@ -1,6 +1,10 @@
-# Heading 1
+#Table of Contents
+1. [Topic 1](#Heading-1) 
+2. [Topic 2](#Media)
+3. [Topic 3](#Contact-Information)
 
-Placeholder text.
+
+# Heading 1
 
 | Information type | Description |
 --- | --- 
@@ -8,7 +12,8 @@ Placeholder text.
 | task | placeholder |
 | References | placeholder |
 
-## Heading 2
+## Media
 ![](https://github.com/JohnTab/TechnicalWriting_test/blob/main/joshua-fuller-RSPVXlTfg1Y-unsplash.jpg)
+
 ## Contact Information
 tabaranza@gmail.com
